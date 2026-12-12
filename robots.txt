@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ctitexas.org/sitemap.xml
+Sitemap: https://ctitexas.org/br/sitemap.xml
